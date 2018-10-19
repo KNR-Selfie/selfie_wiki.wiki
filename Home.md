@@ -28,6 +28,8 @@ The main challenges to overcome were start up light detection, high-speed line d
 
 ## Version 3.0 - _Selfie_ 3.0
 
+<img align="right" height="300" src="https://github.com/KNR-Selfie/selfie_wiki/blob/master/Images/selfie_3.0.png?raw=true">
+
 Preparations for the [F1/10](http://f1tenth.org) competition in Fall 2018 resulted in creation not only of the next vehicle, but also completely new [software stack](https://github.com/KNR-Selfie/selfie_f1tenth), this time based on the [ROS](http://www.ros.org) platform.
 
 The goal of the competition was to design a system capable of autonomously driving a race track in an indoor setup. The resulting solution was navigating using LIDAR and gyroscope+encoders based odometry in combination with previously generated map, doing real-time localization with the particle filter algorithm. It also provided an ability to do the first drive based on LIDAR only to create the map using SLAM approach.
